@@ -78,8 +78,8 @@ const ContactPage = () => {
 
             <div className="space-y-6">
               <ContactItem icon={<FaPhone />} title="Phone" detail="+62 234 5678 9003" delay={200} />
-              <ContactItem icon={<FaEnvelope />} title="Email" detail="contact@tamzidan.com" delay={400} />
-              <ContactItem icon={<FaLocationDot />} title="Location" detail="Bandung, Indonesia" delay={600} />
+              <ContactItem icon={<FaEnvelope />} title="Email" detail="junior@gmail.com" delay={400} />
+              <ContactItem icon={<FaLocationDot />} title="Location" detail="Bali, Indonesia" delay={600} />
             </div>
 
             {/* Social Links */}
