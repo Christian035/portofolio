@@ -4,9 +4,9 @@ import React, { useState, useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { FaBars, FaXmark, FaArrowLeft, FaTrophy } from 'react-icons/fa6';
-import Link from 'next/link'; // 1. WAJIB Import ini
+import Link from 'next/link'; 
 
-// --- Interfaces tetap sama ---
+
 interface Project { title: string; image: string; description: string; technologies: string[]; }
 interface Experience { title: string; company: string; period: string; description: string; }
 interface Client { name: string; company: string; image: string; testimonial: string; }
@@ -25,7 +25,7 @@ const AboutPage: React.FC = () => {
     AOS.refresh();
   }, [view]);
 
-  // --- Data Mock tetap sama ---
+
   const projects: Project[] = [
     { title: "E-Commerce Platform", image: "/img/zoro.jpg", description: "A full-stack e-commerce solution with payment integration", technologies: ["React", "Node.js", "MongoDB"] },
   ];
@@ -82,7 +82,7 @@ const AboutPage: React.FC = () => {
           {['Home', 'About', 'Skills', 'Service', 'Contact'].map((item) => (
             <Link
               key={item}
-              // 2. MODIFIKASI: Gunakan rute bersih tanpa .html
+              
               href={item === 'Home' ? '/' : `/${item.toLowerCase()}`}
               className={`hover:text-[#3ad303] transition-all relative group ${item === 'About' ? 'text-[#3ad303]' : ''}`}
             >

@@ -10,9 +10,8 @@ import {
   FaXmark,
   FaCode
 } from 'react-icons/fa6';
-import Link from 'next/link'; // Import Link dari Next.js
+import Link from 'next/link';
 
-// Interface tetap sama
 interface SkillItem {
   name: string;
   level: string;

@@ -14,7 +14,6 @@ import {
   FaXmark 
 } from 'react-icons/fa6';
 
-// Interface untuk tipe data Service
 interface Service {
   title: string;
   description: string;
@@ -30,7 +29,6 @@ const ServicePage = () => {
     AOS.init({ duration: 1500, offset: 0 });
   }, []);
 
-  // Data Services dikelola dalam array agar kode lebih bersih
   const services: Service[] = [
     {
       title: "Web Development",

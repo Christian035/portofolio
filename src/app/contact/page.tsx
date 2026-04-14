@@ -14,7 +14,7 @@ import {
   FaBars,
   FaXmark 
 } from 'react-icons/fa6';
-import Link from 'next/link'; // Import Link untuk navigasi Next.js
+import Link from 'next/link'; 
 
 const ContactPage = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -119,7 +119,6 @@ const ContactPage = () => {
   );
 };
 
-// --- Sub-Components ---
 
 interface ContactItemProps {
   icon: React.ReactNode;
